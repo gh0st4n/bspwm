@@ -86,7 +86,7 @@ typeset -A menu
 
 # Menu with keys/commands using loginctl (elogind)
 menu=(
-  [⏻    Shutdown]="loginctl poweroff"
+  [⏻   Shutdown]="loginctl poweroff"
   [↻   Reboot]="loginctl reboot"
   [    Suspend]="~/.config/sxhkd/scripts/powermenu-suspend"
   [    Hibernate]="loginctl hibernate"
